@@ -1,0 +1,271 @@
+repetition,run,mode,execution_ms,planning_ms,rows,shared_hit,shared_read,node
+1,1,index,0.035,0.014,94,72,0,Index Scan
+1,2,index,0.023,0.01,94,72,0,Index Scan
+1,3,index,0.024,0.012,94,72,0,Index Scan
+1,4,index,0.404,0.112,94,72,0,Index Scan
+1,5,index,0.026,0.011,94,72,0,Index Scan
+1,6,index,0.026,0.017,94,72,0,Index Scan
+1,7,index,0.386,0.033,94,72,0,Index Scan
+1,8,index,0.05,0.028,94,72,0,Index Scan
+1,9,index,0.032,0.021,94,72,0,Index Scan
+1,10,index,0.088,0.025,94,72,0,Index Scan
+1,11,index,0.028,0.014,94,72,0,Index Scan
+1,12,index,0.059,0.023,94,72,0,Index Scan
+1,13,index,0.12,0.013,94,72,0,Index Scan
+1,14,index,0.036,0.011,94,72,0,Index Scan
+1,15,index,0.023,0.01,94,72,0,Index Scan
+1,16,index,0.023,0.011,94,72,0,Index Scan
+1,17,index,0.022,0.009,94,72,0,Index Scan
+1,18,index,0.022,0.008,94,72,0,Index Scan
+1,19,index,0.022,0.008,94,72,0,Index Scan
+1,20,index,0.022,0.008,94,72,0,Index Scan
+1,21,index,0.022,0.01,94,72,0,Index Scan
+1,22,index,0.022,0.008,94,72,0,Index Scan
+1,23,index,0.022,0.009,94,72,0,Index Scan
+1,24,index,0.023,0.011,94,72,0,Index Scan
+1,25,index,0.022,0.009,94,72,0,Index Scan
+1,26,index,0.02,0.007,94,72,0,Index Scan
+1,27,index,0.021,0.008,94,72,0,Index Scan
+1,28,index,0.024,0.01,94,72,0,Index Scan
+1,29,index,0.026,0.008,94,72,0,Index Scan
+1,30,index,0.022,0.01,94,72,0,Index Scan
+2,1,index,0.024,0.012,94,72,0,Index Scan
+2,2,index,0.033,0.018,94,72,0,Index Scan
+2,3,index,0.023,0.012,94,72,0,Index Scan
+2,4,index,0.023,0.011,94,72,0,Index Scan
+2,5,index,0.023,0.011,94,72,0,Index Scan
+2,6,index,0.023,0.01,94,72,0,Index Scan
+2,7,index,0.023,0.01,94,72,0,Index Scan
+2,8,index,0.023,0.011,94,72,0,Index Scan
+2,9,index,0.022,0.01,94,72,0,Index Scan
+2,10,index,0.022,0.009,94,72,0,Index Scan
+2,11,index,0.031,0.009,94,72,0,Index Scan
+2,12,index,0.023,0.01,94,72,0,Index Scan
+2,13,index,0.024,0.011,94,72,0,Index Scan
+2,14,index,0.022,0.009,94,72,0,Index Scan
+2,15,index,0.022,0.009,94,72,0,Index Scan
+2,16,index,0.026,0.011,94,72,0,Index Scan
+2,17,index,0.022,0.009,94,72,0,Index Scan
+2,18,index,0.024,0.012,94,72,0,Index Scan
+2,19,index,0.023,0.018,94,72,0,Index Scan
+2,20,index,0.022,0.009,94,72,0,Index Scan
+2,21,index,0.022,0.009,94,72,0,Index Scan
+2,22,index,0.022,0.009,94,72,0,Index Scan
+2,23,index,0.027,0.009,94,72,0,Index Scan
+2,24,index,0.022,0.009,94,72,0,Index Scan
+2,25,index,0.022,0.01,94,72,0,Index Scan
+2,26,index,0.022,0.009,94,72,0,Index Scan
+2,27,index,0.038,0.009,94,72,0,Index Scan
+2,28,index,0.022,0.008,94,72,0,Index Scan
+2,29,index,0.023,0.008,94,72,0,Index Scan
+2,30,index,0.021,0.008,94,72,0,Index Scan
+3,1,index,0.025,0.011,94,72,0,Index Scan
+3,2,index,0.023,0.009,94,72,0,Index Scan
+3,3,index,0.022,0.009,94,72,0,Index Scan
+3,4,index,0.022,0.009,94,72,0,Index Scan
+3,5,index,0.022,0.009,94,72,0,Index Scan
+3,6,index,0.023,0.011,94,72,0,Index Scan
+3,7,index,0.022,0.01,94,72,0,Index Scan
+3,8,index,0.022,0.01,94,72,0,Index Scan
+3,9,index,0.022,0.01,94,72,0,Index Scan
+3,10,index,0.024,0.013,94,72,0,Index Scan
+3,11,index,0.022,0.009,94,72,0,Index Scan
+3,12,index,0.022,0.01,94,72,0,Index Scan
+3,13,index,0.022,0.01,94,72,0,Index Scan
+3,14,index,0.023,0.01,94,72,0,Index Scan
+3,15,index,0.022,0.009,94,72,0,Index Scan
+3,16,index,0.019,0.008,94,72,0,Index Scan
+3,17,index,0.022,0.021,94,72,0,Index Scan
+3,18,index,0.022,0.009,94,72,0,Index Scan
+3,19,index,0.022,0.009,94,72,0,Index Scan
+3,20,index,0.022,0.011,94,72,0,Index Scan
+3,21,index,0.025,0.013,94,72,0,Index Scan
+3,22,index,0.025,0.01,94,72,0,Index Scan
+3,23,index,0.021,0.008,94,72,0,Index Scan
+3,24,index,0.022,0.009,94,72,0,Index Scan
+3,25,index,0.022,0.009,94,72,0,Index Scan
+3,26,index,0.023,0.01,94,72,0,Index Scan
+3,27,index,0.022,0.009,94,72,0,Index Scan
+3,28,index,0.019,0.008,94,72,0,Index Scan
+3,29,index,0.022,0.009,94,72,0,Index Scan
+3,30,index,0.022,0.009,94,72,0,Index Scan
+1,1,bitmap,0.04,0.012,94,72,0,Bitmap Heap Scan
+1,2,bitmap,0.046,0.018,94,72,0,Bitmap Heap Scan
+1,3,bitmap,0.035,0.01,94,72,0,Bitmap Heap Scan
+1,4,bitmap,0.147,0.048,94,72,0,Bitmap Heap Scan
+1,5,bitmap,0.04,0.013,94,72,0,Bitmap Heap Scan
+1,6,bitmap,0.038,0.01,94,72,0,Bitmap Heap Scan
+1,7,bitmap,0.24,0.046,94,72,0,Bitmap Heap Scan
+1,8,bitmap,0.108,0.053,94,72,0,Bitmap Heap Scan
+1,9,bitmap,0.147,0.069,94,72,0,Bitmap Heap Scan
+1,10,bitmap,0.227,0.067,94,72,0,Bitmap Heap Scan
+1,11,bitmap,0.068,0.023,94,72,0,Bitmap Heap Scan
+1,12,bitmap,0.044,0.016,94,72,0,Bitmap Heap Scan
+1,13,bitmap,0.072,0.039,94,72,0,Bitmap Heap Scan
+1,14,bitmap,0.04,0.014,94,72,0,Bitmap Heap Scan
+1,15,bitmap,0.046,0.011,94,72,0,Bitmap Heap Scan
+1,16,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+1,17,bitmap,0.035,0.009,94,72,0,Bitmap Heap Scan
+1,18,bitmap,0.036,0.015,94,72,0,Bitmap Heap Scan
+1,19,bitmap,0.033,0.008,94,72,0,Bitmap Heap Scan
+1,20,bitmap,0.036,0.011,94,72,0,Bitmap Heap Scan
+1,21,bitmap,0.033,0.008,94,72,0,Bitmap Heap Scan
+1,22,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+1,23,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+1,24,bitmap,0.037,0.012,94,72,0,Bitmap Heap Scan
+1,25,bitmap,0.038,0.015,94,72,0,Bitmap Heap Scan
+1,26,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+1,27,bitmap,0.033,0.008,94,72,0,Bitmap Heap Scan
+1,28,bitmap,0.032,0.008,94,72,0,Bitmap Heap Scan
+1,29,bitmap,0.033,0.008,94,72,0,Bitmap Heap Scan
+1,30,bitmap,0.032,0.008,94,72,0,Bitmap Heap Scan
+2,1,bitmap,0.036,0.009,94,72,0,Bitmap Heap Scan
+2,2,bitmap,0.056,0.019,94,72,0,Bitmap Heap Scan
+2,3,bitmap,0.037,0.01,94,72,0,Bitmap Heap Scan
+2,4,bitmap,0.038,0.013,94,72,0,Bitmap Heap Scan
+2,5,bitmap,0.085,0.034,94,72,0,Bitmap Heap Scan
+2,6,bitmap,0.037,0.011,94,72,0,Bitmap Heap Scan
+2,7,bitmap,0.035,0.011,94,72,0,Bitmap Heap Scan
+2,8,bitmap,0.035,0.01,94,72,0,Bitmap Heap Scan
+2,9,bitmap,0.034,0.01,94,72,0,Bitmap Heap Scan
+2,10,bitmap,0.036,0.011,94,72,0,Bitmap Heap Scan
+2,11,bitmap,0.048,0.02,94,72,0,Bitmap Heap Scan
+2,12,bitmap,0.039,0.009,94,72,0,Bitmap Heap Scan
+2,13,bitmap,0.035,0.01,94,72,0,Bitmap Heap Scan
+2,14,bitmap,0.036,0.01,94,72,0,Bitmap Heap Scan
+2,15,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+2,16,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+2,17,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+2,18,bitmap,0.036,0.012,94,72,0,Bitmap Heap Scan
+2,19,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+2,20,bitmap,0.035,0.009,94,72,0,Bitmap Heap Scan
+2,21,bitmap,0.035,0.009,94,72,0,Bitmap Heap Scan
+2,22,bitmap,0.041,0.014,94,72,0,Bitmap Heap Scan
+2,23,bitmap,0.042,0.016,94,72,0,Bitmap Heap Scan
+2,24,bitmap,0.05,0.014,94,72,0,Bitmap Heap Scan
+2,25,bitmap,0.036,0.009,94,72,0,Bitmap Heap Scan
+2,26,bitmap,0.034,0.008,94,72,0,Bitmap Heap Scan
+2,27,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+2,28,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+2,29,bitmap,0.036,0.008,94,72,0,Bitmap Heap Scan
+2,30,bitmap,0.034,0.008,94,72,0,Bitmap Heap Scan
+3,1,bitmap,0.038,0.011,94,72,0,Bitmap Heap Scan
+3,2,bitmap,0.035,0.009,94,72,0,Bitmap Heap Scan
+3,3,bitmap,0.042,0.009,94,72,0,Bitmap Heap Scan
+3,4,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+3,5,bitmap,0.037,0.01,94,72,0,Bitmap Heap Scan
+3,6,bitmap,0.033,0.009,94,72,0,Bitmap Heap Scan
+3,7,bitmap,0.036,0.01,94,72,0,Bitmap Heap Scan
+3,8,bitmap,0.035,0.01,94,72,0,Bitmap Heap Scan
+3,9,bitmap,0.034,0.009,94,72,0,Bitmap Heap Scan
+3,10,bitmap,0.036,0.012,94,72,0,Bitmap Heap Scan
+3,11,bitmap,0.036,0.012,94,72,0,Bitmap Heap Scan
+3,12,bitmap,0.034,0.011,94,72,0,Bitmap Heap Scan
+3,13,bitmap,0.033,0.01,94,72,0,Bitmap Heap Scan
+3,14,bitmap,0.033,0.01,94,72,0,Bitmap Heap Scan
+3,15,bitmap,0.033,0.009,94,72,0,Bitmap Heap Scan
+3,16,bitmap,0.032,0.009,94,72,0,Bitmap Heap Scan
+3,17,bitmap,0.032,0.009,94,72,0,Bitmap Heap Scan
+3,18,bitmap,0.035,0.009,94,72,0,Bitmap Heap Scan
+3,19,bitmap,0.032,0.009,94,72,0,Bitmap Heap Scan
+3,20,bitmap,0.032,0.011,94,72,0,Bitmap Heap Scan
+3,21,bitmap,0.034,0.008,94,72,0,Bitmap Heap Scan
+3,22,bitmap,0.033,0.008,94,72,0,Bitmap Heap Scan
+3,23,bitmap,0.033,0.009,94,72,0,Bitmap Heap Scan
+3,24,bitmap,0.032,0.009,94,72,0,Bitmap Heap Scan
+3,25,bitmap,0.032,0.009,94,72,0,Bitmap Heap Scan
+3,26,bitmap,0.042,0.01,94,72,0,Bitmap Heap Scan
+3,27,bitmap,0.033,0.009,94,72,0,Bitmap Heap Scan
+3,28,bitmap,0.032,0.009,94,72,0,Bitmap Heap Scan
+3,29,bitmap,0.032,0.009,94,72,0,Bitmap Heap Scan
+3,30,bitmap,0.032,0.009,94,72,0,Bitmap Heap Scan
+1,1,sequential,0.44,0.021,94,132,0,Seq Scan
+1,2,sequential,0.407,0.012,94,132,0,Seq Scan
+1,3,sequential,0.973,0.054,94,132,0,Seq Scan
+1,4,sequential,0.468,0.016,94,132,0,Seq Scan
+1,5,sequential,0.422,0.01,94,132,0,Seq Scan
+1,6,sequential,0.509,0.033,94,132,0,Seq Scan
+1,7,sequential,0.411,0.015,94,132,0,Seq Scan
+1,8,sequential,0.665,0.032,94,132,0,Seq Scan
+1,9,sequential,0.866,0.017,94,132,0,Seq Scan
+1,10,sequential,0.97,0.063,94,132,0,Seq Scan
+1,11,sequential,0.736,0.025,94,132,0,Seq Scan
+1,12,sequential,1.227,0.066,94,132,0,Seq Scan
+1,13,sequential,1.172,0.065,94,132,0,Seq Scan
+1,14,sequential,0.446,0.015,94,132,0,Seq Scan
+1,15,sequential,0.407,0.013,94,132,0,Seq Scan
+1,16,sequential,0.398,0.01,94,132,0,Seq Scan
+1,17,sequential,0.396,0.009,94,132,0,Seq Scan
+1,18,sequential,0.396,0.008,94,132,0,Seq Scan
+1,19,sequential,0.4,0.008,94,132,0,Seq Scan
+1,20,sequential,0.408,0.008,94,132,0,Seq Scan
+1,21,sequential,0.403,0.009,94,132,0,Seq Scan
+1,22,sequential,0.395,0.008,94,132,0,Seq Scan
+1,23,sequential,0.396,0.009,94,132,0,Seq Scan
+1,24,sequential,0.436,0.008,94,132,0,Seq Scan
+1,25,sequential,0.426,0.01,94,132,0,Seq Scan
+1,26,sequential,0.402,0.008,94,132,0,Seq Scan
+1,27,sequential,0.396,0.008,94,132,0,Seq Scan
+1,28,sequential,0.405,0.008,94,132,0,Seq Scan
+1,29,sequential,0.437,0.014,94,132,0,Seq Scan
+1,30,sequential,0.404,0.008,94,132,0,Seq Scan
+2,1,sequential,0.396,0.008,94,132,0,Seq Scan
+2,2,sequential,0.818,0.046,94,132,0,Seq Scan
+2,3,sequential,0.407,0.02,94,132,0,Seq Scan
+2,4,sequential,0.418,0.012,94,132,0,Seq Scan
+2,5,sequential,0.49,0.012,94,132,0,Seq Scan
+2,6,sequential,0.403,0.01,94,132,0,Seq Scan
+2,7,sequential,0.396,0.007,94,132,0,Seq Scan
+2,8,sequential,0.397,0.009,94,132,0,Seq Scan
+2,9,sequential,0.42,0.011,94,132,0,Seq Scan
+2,10,sequential,0.397,0.01,94,132,0,Seq Scan
+2,11,sequential,0.408,0.007,94,132,0,Seq Scan
+2,12,sequential,0.405,0.009,94,132,0,Seq Scan
+2,13,sequential,0.642,0.021,94,132,0,Seq Scan
+2,14,sequential,0.418,0.009,94,132,0,Seq Scan
+2,15,sequential,0.408,0.02,94,132,0,Seq Scan
+2,16,sequential,0.396,0.008,94,132,0,Seq Scan
+2,17,sequential,0.397,0.009,94,132,0,Seq Scan
+2,18,sequential,0.398,0.009,94,132,0,Seq Scan
+2,19,sequential,0.395,0.009,94,132,0,Seq Scan
+2,20,sequential,0.406,0.01,94,132,0,Seq Scan
+2,21,sequential,0.399,0.009,94,132,0,Seq Scan
+2,22,sequential,0.448,0.01,94,132,0,Seq Scan
+2,23,sequential,0.423,0.013,94,132,0,Seq Scan
+2,24,sequential,0.4,0.01,94,132,0,Seq Scan
+2,25,sequential,0.397,0.009,94,132,0,Seq Scan
+2,26,sequential,0.41,0.008,94,132,0,Seq Scan
+2,27,sequential,0.408,0.009,94,132,0,Seq Scan
+2,28,sequential,0.401,0.008,94,132,0,Seq Scan
+2,29,sequential,0.398,0.008,94,132,0,Seq Scan
+2,30,sequential,0.403,0.008,94,132,0,Seq Scan
+3,1,sequential,0.408,0.014,94,132,0,Seq Scan
+3,2,sequential,0.397,0.01,94,132,0,Seq Scan
+3,3,sequential,0.6,0.009,94,132,0,Seq Scan
+3,4,sequential,0.415,0.008,94,132,0,Seq Scan
+3,5,sequential,0.403,0.012,94,132,0,Seq Scan
+3,6,sequential,0.406,0.01,94,132,0,Seq Scan
+3,7,sequential,0.396,0.01,94,132,0,Seq Scan
+3,8,sequential,0.41,0.026,94,132,0,Seq Scan
+3,9,sequential,0.396,0.009,94,132,0,Seq Scan
+3,10,sequential,0.406,0.008,94,132,0,Seq Scan
+3,11,sequential,0.409,0.009,94,132,0,Seq Scan
+3,12,sequential,0.405,0.013,94,132,0,Seq Scan
+3,13,sequential,0.396,0.01,94,132,0,Seq Scan
+3,14,sequential,0.409,0.009,94,132,0,Seq Scan
+3,15,sequential,0.402,0.009,94,132,0,Seq Scan
+3,16,sequential,0.398,0.009,94,132,0,Seq Scan
+3,17,sequential,0.398,0.007,94,132,0,Seq Scan
+3,18,sequential,0.396,0.008,94,132,0,Seq Scan
+3,19,sequential,0.41,0.009,94,132,0,Seq Scan
+3,20,sequential,0.396,0.009,94,132,0,Seq Scan
+3,21,sequential,0.408,0.011,94,132,0,Seq Scan
+3,22,sequential,0.396,0.009,94,132,0,Seq Scan
+3,23,sequential,0.395,0.009,94,132,0,Seq Scan
+3,24,sequential,0.396,0.008,94,132,0,Seq Scan
+3,25,sequential,0.395,0.008,94,132,0,Seq Scan
+3,26,sequential,0.403,0.008,94,132,0,Seq Scan
+3,27,sequential,0.396,0.008,94,132,0,Seq Scan
+3,28,sequential,0.406,0.008,94,132,0,Seq Scan
+3,29,sequential,0.452,0.014,94,132,0,Seq Scan
+3,30,sequential,0.406,0.008,94,132,0,Seq Scan

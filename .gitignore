@@ -1,0 +1,16 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local data / IDE / OS
+*.sqlite3
+.env
+.idea/
+.DS_Store
+
+# Old local copies
+docker-compose.yml.backup
+docker-compose.yml.yaml
+backend/requirements.txt

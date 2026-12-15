@@ -1,0 +1,2834 @@
+{
+    "metadata": {
+        "timestamp_utc": "20261120T151155Z",
+        "category_id": 1,
+        "expected_rows": 94,
+        "repetitions": 3,
+        "runs_per_repetition": 30,
+        "paired_runs_per_mode": 90,
+        "warmup_per_repetition": 5,
+        "bootstrap_iterations": 10000,
+        "random_seed": 42,
+        "confidence_level": 0.95,
+        "significance_level": 0.05,
+        "multiple_testing_correction": "Holm-Bonferroni",
+        "number_of_comparisons": 3
+    },
+    "summary": {
+        "index": {
+            "runs": 90,
+            "average_execution_ms": 0.0342,
+            "median_execution_ms": 0.022,
+            "min_execution_ms": 0.019,
+            "max_execution_ms": 0.404,
+            "stdev_execution_ms": 0.0563,
+            "p95_execution_ms": 0.059,
+            "p99_execution_ms": 0.404,
+            "average_planning_ms": 0.0122,
+            "average_shared_hit": 72,
+            "average_shared_read": 0
+        },
+        "bitmap": {
+            "runs": 90,
+            "average_execution_ms": 0.045,
+            "median_execution_ms": 0.035,
+            "min_execution_ms": 0.032,
+            "max_execution_ms": 0.24,
+            "stdev_execution_ms": 0.0347,
+            "p95_execution_ms": 0.108,
+            "p99_execution_ms": 0.24,
+            "average_planning_ms": 0.0137,
+            "average_shared_hit": 72,
+            "average_shared_read": 0
+        },
+        "sequential": {
+            "runs": 90,
+            "average_execution_ms": 0.4603,
+            "median_execution_ms": 0.406,
+            "min_execution_ms": 0.395,
+            "max_execution_ms": 1.227,
+            "stdev_execution_ms": 0.1615,
+            "p95_execution_ms": 0.866,
+            "p99_execution_ms": 1.227,
+            "average_planning_ms": 0.0137,
+            "average_shared_hit": 132,
+            "average_shared_read": 0
+        }
+    },
+    "statistical_analysis": {
+        "index_vs_sequential": {
+            "comparison": "sequential_vs_index",
+            "paired_runs": 90,
+            "mean_difference_ms": 0.4261,
+            "median_difference_ms": 0.382,
+            "wilcoxon_statistic": 0.0,
+            "p_value": 1.6786383909082923e-16,
+            "significant_before_correction_at_0_05": true,
+            "confidence_interval": {
+                "lower_95": 0.3948,
+                "upper_95": 0.4614,
+                "method": "Percentile bootstrap",
+                "iterations": 10000
+            },
+            "effect_size_rank_biserial": 1.0,
+            "effect_interpretation": "Large",
+            "positive_difference_means": "index is faster",
+            "p_value_holm_adjusted": 0.0,
+            "significant_after_holm": true,
+            "holm_rank": 1,
+            "holm_threshold": 0.01666667
+        },
+        "bitmap_vs_sequential": {
+            "comparison": "sequential_vs_bitmap",
+            "paired_runs": 90,
+            "mean_difference_ms": 0.4153,
+            "median_difference_ms": 0.3695,
+            "wilcoxon_statistic": 0.0,
+            "p_value": 1.7214525085703805e-16,
+            "significant_before_correction_at_0_05": true,
+            "confidence_interval": {
+                "lower_95": 0.3872,
+                "upper_95": 0.449,
+                "method": "Percentile bootstrap",
+                "iterations": 10000
+            },
+            "effect_size_rank_biserial": 1.0,
+            "effect_interpretation": "Large",
+            "positive_difference_means": "bitmap is faster",
+            "p_value_holm_adjusted": 0.0,
+            "significant_after_holm": true,
+            "holm_rank": 2,
+            "holm_threshold": 0.025
+        },
+        "index_vs_bitmap": {
+            "comparison": "bitmap_vs_index",
+            "paired_runs": 90,
+            "mean_difference_ms": 0.0107,
+            "median_difference_ms": 0.012,
+            "wilcoxon_statistic": 334.0,
+            "p_value": 5.1786500794543535e-12,
+            "significant_before_correction_at_0_05": true,
+            "confidence_interval": {
+                "lower_95": 0.002,
+                "upper_95": 0.018,
+                "method": "Percentile bootstrap",
+                "iterations": 10000
+            },
+            "effect_size_rank_biserial": 0.8369,
+            "effect_interpretation": "Large",
+            "positive_difference_means": "index is faster",
+            "p_value_holm_adjusted": 0.0,
+            "significant_after_holm": true,
+            "holm_rank": 3,
+            "holm_threshold": 0.05
+        }
+    },
+    "raw_results": {
+        "index": [
+            {
+                "repetition": 1,
+                "run": 1,
+                "execution_ms": 0.035,
+                "planning_ms": 0.014,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 2,
+                "execution_ms": 0.023,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 3,
+                "execution_ms": 0.024,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 4,
+                "execution_ms": 0.404,
+                "planning_ms": 0.112,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 5,
+                "execution_ms": 0.026,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 6,
+                "execution_ms": 0.026,
+                "planning_ms": 0.017,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 7,
+                "execution_ms": 0.386,
+                "planning_ms": 0.033,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 8,
+                "execution_ms": 0.05,
+                "planning_ms": 0.028,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 9,
+                "execution_ms": 0.032,
+                "planning_ms": 0.021,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 10,
+                "execution_ms": 0.088,
+                "planning_ms": 0.025,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 11,
+                "execution_ms": 0.028,
+                "planning_ms": 0.014,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 12,
+                "execution_ms": 0.059,
+                "planning_ms": 0.023,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 13,
+                "execution_ms": 0.12,
+                "planning_ms": 0.013,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 14,
+                "execution_ms": 0.036,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 15,
+                "execution_ms": 0.023,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 16,
+                "execution_ms": 0.023,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 17,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 18,
+                "execution_ms": 0.022,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 19,
+                "execution_ms": 0.022,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 20,
+                "execution_ms": 0.022,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 21,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 22,
+                "execution_ms": 0.022,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 23,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 24,
+                "execution_ms": 0.023,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 25,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 26,
+                "execution_ms": 0.02,
+                "planning_ms": 0.007,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 27,
+                "execution_ms": 0.021,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 28,
+                "execution_ms": 0.024,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 29,
+                "execution_ms": 0.026,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 30,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 1,
+                "execution_ms": 0.024,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 2,
+                "execution_ms": 0.033,
+                "planning_ms": 0.018,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 3,
+                "execution_ms": 0.023,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 4,
+                "execution_ms": 0.023,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 5,
+                "execution_ms": 0.023,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 6,
+                "execution_ms": 0.023,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 7,
+                "execution_ms": 0.023,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 8,
+                "execution_ms": 0.023,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 9,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 10,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 11,
+                "execution_ms": 0.031,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 12,
+                "execution_ms": 0.023,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 13,
+                "execution_ms": 0.024,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 14,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 15,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 16,
+                "execution_ms": 0.026,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 17,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 18,
+                "execution_ms": 0.024,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 19,
+                "execution_ms": 0.023,
+                "planning_ms": 0.018,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 20,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 21,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 22,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 23,
+                "execution_ms": 0.027,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 24,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 25,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 26,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 27,
+                "execution_ms": 0.038,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 28,
+                "execution_ms": 0.022,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 29,
+                "execution_ms": 0.023,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 30,
+                "execution_ms": 0.021,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 1,
+                "execution_ms": 0.025,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 2,
+                "execution_ms": 0.023,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 3,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 4,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 5,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 6,
+                "execution_ms": 0.023,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 7,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 8,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 9,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 10,
+                "execution_ms": 0.024,
+                "planning_ms": 0.013,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 11,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 12,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 13,
+                "execution_ms": 0.022,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 14,
+                "execution_ms": 0.023,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 15,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 16,
+                "execution_ms": 0.019,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 17,
+                "execution_ms": 0.022,
+                "planning_ms": 0.021,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 18,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 19,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 20,
+                "execution_ms": 0.022,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 21,
+                "execution_ms": 0.025,
+                "planning_ms": 0.013,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 22,
+                "execution_ms": 0.025,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 23,
+                "execution_ms": 0.021,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 24,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 25,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 26,
+                "execution_ms": 0.023,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 27,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 28,
+                "execution_ms": 0.019,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 29,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 30,
+                "execution_ms": 0.022,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Index Scan"
+            }
+        ],
+        "bitmap": [
+            {
+                "repetition": 1,
+                "run": 1,
+                "execution_ms": 0.04,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 2,
+                "execution_ms": 0.046,
+                "planning_ms": 0.018,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 3,
+                "execution_ms": 0.035,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 4,
+                "execution_ms": 0.147,
+                "planning_ms": 0.048,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 5,
+                "execution_ms": 0.04,
+                "planning_ms": 0.013,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 6,
+                "execution_ms": 0.038,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 7,
+                "execution_ms": 0.24,
+                "planning_ms": 0.046,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 8,
+                "execution_ms": 0.108,
+                "planning_ms": 0.053,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 9,
+                "execution_ms": 0.147,
+                "planning_ms": 0.069,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 10,
+                "execution_ms": 0.227,
+                "planning_ms": 0.067,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 11,
+                "execution_ms": 0.068,
+                "planning_ms": 0.023,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 12,
+                "execution_ms": 0.044,
+                "planning_ms": 0.016,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 13,
+                "execution_ms": 0.072,
+                "planning_ms": 0.039,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 14,
+                "execution_ms": 0.04,
+                "planning_ms": 0.014,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 15,
+                "execution_ms": 0.046,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 16,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 17,
+                "execution_ms": 0.035,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 18,
+                "execution_ms": 0.036,
+                "planning_ms": 0.015,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 19,
+                "execution_ms": 0.033,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 20,
+                "execution_ms": 0.036,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 21,
+                "execution_ms": 0.033,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 22,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 23,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 24,
+                "execution_ms": 0.037,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 25,
+                "execution_ms": 0.038,
+                "planning_ms": 0.015,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 26,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 27,
+                "execution_ms": 0.033,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 28,
+                "execution_ms": 0.032,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 29,
+                "execution_ms": 0.033,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 30,
+                "execution_ms": 0.032,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 1,
+                "execution_ms": 0.036,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 2,
+                "execution_ms": 0.056,
+                "planning_ms": 0.019,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 3,
+                "execution_ms": 0.037,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 4,
+                "execution_ms": 0.038,
+                "planning_ms": 0.013,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 5,
+                "execution_ms": 0.085,
+                "planning_ms": 0.034,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 6,
+                "execution_ms": 0.037,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 7,
+                "execution_ms": 0.035,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 8,
+                "execution_ms": 0.035,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 9,
+                "execution_ms": 0.034,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 10,
+                "execution_ms": 0.036,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 11,
+                "execution_ms": 0.048,
+                "planning_ms": 0.02,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 12,
+                "execution_ms": 0.039,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 13,
+                "execution_ms": 0.035,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 14,
+                "execution_ms": 0.036,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 15,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 16,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 17,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 18,
+                "execution_ms": 0.036,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 19,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 20,
+                "execution_ms": 0.035,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 21,
+                "execution_ms": 0.035,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 22,
+                "execution_ms": 0.041,
+                "planning_ms": 0.014,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 23,
+                "execution_ms": 0.042,
+                "planning_ms": 0.016,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 24,
+                "execution_ms": 0.05,
+                "planning_ms": 0.014,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 25,
+                "execution_ms": 0.036,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 26,
+                "execution_ms": 0.034,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 27,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 28,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 29,
+                "execution_ms": 0.036,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 30,
+                "execution_ms": 0.034,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 1,
+                "execution_ms": 0.038,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 2,
+                "execution_ms": 0.035,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 3,
+                "execution_ms": 0.042,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 4,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 5,
+                "execution_ms": 0.037,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 6,
+                "execution_ms": 0.033,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 7,
+                "execution_ms": 0.036,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 8,
+                "execution_ms": 0.035,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 9,
+                "execution_ms": 0.034,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 10,
+                "execution_ms": 0.036,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 11,
+                "execution_ms": 0.036,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 12,
+                "execution_ms": 0.034,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 13,
+                "execution_ms": 0.033,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 14,
+                "execution_ms": 0.033,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 15,
+                "execution_ms": 0.033,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 16,
+                "execution_ms": 0.032,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 17,
+                "execution_ms": 0.032,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 18,
+                "execution_ms": 0.035,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 19,
+                "execution_ms": 0.032,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 20,
+                "execution_ms": 0.032,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 21,
+                "execution_ms": 0.034,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 22,
+                "execution_ms": 0.033,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 23,
+                "execution_ms": 0.033,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 24,
+                "execution_ms": 0.032,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 25,
+                "execution_ms": 0.032,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 26,
+                "execution_ms": 0.042,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 27,
+                "execution_ms": 0.033,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 28,
+                "execution_ms": 0.032,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 29,
+                "execution_ms": 0.032,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 30,
+                "execution_ms": 0.032,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 72,
+                "shared_read": 0,
+                "node": "Bitmap Heap Scan"
+            }
+        ],
+        "sequential": [
+            {
+                "repetition": 1,
+                "run": 1,
+                "execution_ms": 0.44,
+                "planning_ms": 0.021,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 2,
+                "execution_ms": 0.407,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 3,
+                "execution_ms": 0.973,
+                "planning_ms": 0.054,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 4,
+                "execution_ms": 0.468,
+                "planning_ms": 0.016,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 5,
+                "execution_ms": 0.422,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 6,
+                "execution_ms": 0.509,
+                "planning_ms": 0.033,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 7,
+                "execution_ms": 0.411,
+                "planning_ms": 0.015,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 8,
+                "execution_ms": 0.665,
+                "planning_ms": 0.032,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 9,
+                "execution_ms": 0.866,
+                "planning_ms": 0.017,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 10,
+                "execution_ms": 0.97,
+                "planning_ms": 0.063,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 11,
+                "execution_ms": 0.736,
+                "planning_ms": 0.025,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 12,
+                "execution_ms": 1.227,
+                "planning_ms": 0.066,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 13,
+                "execution_ms": 1.172,
+                "planning_ms": 0.065,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 14,
+                "execution_ms": 0.446,
+                "planning_ms": 0.015,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 15,
+                "execution_ms": 0.407,
+                "planning_ms": 0.013,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 16,
+                "execution_ms": 0.398,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 17,
+                "execution_ms": 0.396,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 18,
+                "execution_ms": 0.396,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 19,
+                "execution_ms": 0.4,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 20,
+                "execution_ms": 0.408,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 21,
+                "execution_ms": 0.403,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 22,
+                "execution_ms": 0.395,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 23,
+                "execution_ms": 0.396,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 24,
+                "execution_ms": 0.436,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 25,
+                "execution_ms": 0.426,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 26,
+                "execution_ms": 0.402,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 27,
+                "execution_ms": 0.396,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 28,
+                "execution_ms": 0.405,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 29,
+                "execution_ms": 0.437,
+                "planning_ms": 0.014,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 1,
+                "run": 30,
+                "execution_ms": 0.404,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 1,
+                "execution_ms": 0.396,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 2,
+                "execution_ms": 0.818,
+                "planning_ms": 0.046,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 3,
+                "execution_ms": 0.407,
+                "planning_ms": 0.02,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 4,
+                "execution_ms": 0.418,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 5,
+                "execution_ms": 0.49,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 6,
+                "execution_ms": 0.403,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 7,
+                "execution_ms": 0.396,
+                "planning_ms": 0.007,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 8,
+                "execution_ms": 0.397,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 9,
+                "execution_ms": 0.42,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 10,
+                "execution_ms": 0.397,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 11,
+                "execution_ms": 0.408,
+                "planning_ms": 0.007,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 12,
+                "execution_ms": 0.405,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 13,
+                "execution_ms": 0.642,
+                "planning_ms": 0.021,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 14,
+                "execution_ms": 0.418,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 15,
+                "execution_ms": 0.408,
+                "planning_ms": 0.02,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 16,
+                "execution_ms": 0.396,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 17,
+                "execution_ms": 0.397,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 18,
+                "execution_ms": 0.398,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 19,
+                "execution_ms": 0.395,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 20,
+                "execution_ms": 0.406,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 21,
+                "execution_ms": 0.399,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 22,
+                "execution_ms": 0.448,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 23,
+                "execution_ms": 0.423,
+                "planning_ms": 0.013,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 24,
+                "execution_ms": 0.4,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 25,
+                "execution_ms": 0.397,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 26,
+                "execution_ms": 0.41,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 27,
+                "execution_ms": 0.408,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 28,
+                "execution_ms": 0.401,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 29,
+                "execution_ms": 0.398,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 2,
+                "run": 30,
+                "execution_ms": 0.403,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 1,
+                "execution_ms": 0.408,
+                "planning_ms": 0.014,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 2,
+                "execution_ms": 0.397,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 3,
+                "execution_ms": 0.6,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 4,
+                "execution_ms": 0.415,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 5,
+                "execution_ms": 0.403,
+                "planning_ms": 0.012,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 6,
+                "execution_ms": 0.406,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 7,
+                "execution_ms": 0.396,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 8,
+                "execution_ms": 0.41,
+                "planning_ms": 0.026,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 9,
+                "execution_ms": 0.396,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 10,
+                "execution_ms": 0.406,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 11,
+                "execution_ms": 0.409,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 12,
+                "execution_ms": 0.405,
+                "planning_ms": 0.013,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 13,
+                "execution_ms": 0.396,
+                "planning_ms": 0.01,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 14,
+                "execution_ms": 0.409,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 15,
+                "execution_ms": 0.402,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 16,
+                "execution_ms": 0.398,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 17,
+                "execution_ms": 0.398,
+                "planning_ms": 0.007,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 18,
+                "execution_ms": 0.396,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 19,
+                "execution_ms": 0.41,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 20,
+                "execution_ms": 0.396,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 21,
+                "execution_ms": 0.408,
+                "planning_ms": 0.011,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 22,
+                "execution_ms": 0.396,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 23,
+                "execution_ms": 0.395,
+                "planning_ms": 0.009,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 24,
+                "execution_ms": 0.396,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 25,
+                "execution_ms": 0.395,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 26,
+                "execution_ms": 0.403,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 27,
+                "execution_ms": 0.396,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 28,
+                "execution_ms": 0.406,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 29,
+                "execution_ms": 0.452,
+                "planning_ms": 0.014,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            },
+            {
+                "repetition": 3,
+                "run": 30,
+                "execution_ms": 0.406,
+                "planning_ms": 0.008,
+                "rows": 94,
+                "shared_hit": 132,
+                "shared_read": 0,
+                "node": "Seq Scan"
+            }
+        ]
+    }
+}

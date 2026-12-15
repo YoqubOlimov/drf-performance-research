@@ -1,0 +1,171 @@
+{
+  "experiment": "DRF API end-to-end: N+1 vs select_related vs Redis cache",
+  "timestamp_utc": "20261215T214854Z",
+  "configuration": {
+    "runs": 30,
+    "warmup": 5,
+    "repetitions": 3,
+    "items_per_response": 10000,
+    "random_seed": 42,
+    "bootstrap_iterations": 10000,
+    "alpha": 0.05,
+    "client": "rest_framework.test.APIClient (in-process)",
+    "cache": "django-redis, cache-aside, serialized data"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "django": "5.2.19",
+    "drf": "3.16.1",
+    "postgresql": "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "machine": "arm64"
+  },
+  "summary": {
+    "normal": {
+      "n": 90,
+      "mean": 2886.142298888889,
+      "median": 2850.2303,
+      "stdev": 122.63658958233817,
+      "min": 2742.2566,
+      "max": 3467.6354,
+      "p95": 3134.3539,
+      "p99": 3467.6354,
+      "mean_ci_95": {
+        "lower_95": 2862.2245166666667,
+        "upper_95": 2912.5985977777777,
+        "method": "Percentile bootstrap",
+        "iterations": 10000
+      },
+      "queries_per_request": [
+        10001
+      ],
+      "response_bytes": [
+        1235043
+      ]
+    },
+    "optimized": {
+      "n": 90,
+      "mean": 153.2399611111111,
+      "median": 149.50475,
+      "stdev": 26.033491736088056,
+      "min": 110.1743,
+      "max": 240.6166,
+      "p95": 198.2816,
+      "p99": 240.6166,
+      "mean_ci_95": {
+        "lower_95": 148.1325688888889,
+        "upper_95": 158.65357777777777,
+        "method": "Percentile bootstrap",
+        "iterations": 10000
+      },
+      "queries_per_request": [
+        1
+      ],
+      "response_bytes": [
+        1235043
+      ]
+    },
+    "cached": {
+      "n": 90,
+      "mean": 24.19670111111111,
+      "median": 18.80545,
+      "stdev": 21.405765054362877,
+      "min": 12.1296,
+      "max": 209.0026,
+      "p95": 37.547,
+      "p99": 209.0026,
+      "mean_ci_95": {
+        "lower_95": 20.82122777777778,
+        "upper_95": 29.33799777777778,
+        "method": "Percentile bootstrap",
+        "iterations": 10000
+      },
+      "queries_per_request": [
+        0,
+        1
+      ],
+      "response_bytes": [
+        1235043
+      ],
+      "cold_miss_ms": 225.03862499434035,
+      "cold_miss_queries": 1
+    }
+  },
+  "comparisons": {
+    "normal_vs_optimized": {
+      "comparison": "normal_vs_optimized",
+      "paired_runs": 90,
+      "baseline_mean": 2886.142298888889,
+      "treatment_mean": 153.2399611111111,
+      "speedup_mean": 18.834136200257888,
+      "speedup_median": 19.06447989110714,
+      "reduction_pct": 94.69049183160146,
+      "mean_difference": 2732.9023377777776,
+      "median_difference": 2700.6566000000003,
+      "difference_ci_95": {
+        "lower_95": 2709.083237777778,
+        "upper_95": 2758.6785811111113,
+        "method": "Percentile bootstrap",
+        "iterations": 10000
+      },
+      "wilcoxon_statistic": 0.0,
+      "p_value": 1.7437900167092118e-16,
+      "effect_size_rank_biserial": 1.0,
+      "effect_interpretation": "Large",
+      "p_value_holm_adjusted": 5.231370050127636e-16,
+      "holm_threshold": 0.016666666666666666,
+      "holm_rank": 1,
+      "significant_after_holm": true
+    },
+    "optimized_vs_cached": {
+      "comparison": "optimized_vs_cached",
+      "paired_runs": 90,
+      "baseline_mean": 153.2399611111111,
+      "treatment_mean": 24.19670111111111,
+      "speedup_mean": 6.333093110810193,
+      "speedup_median": 7.950075642965204,
+      "reduction_pct": 84.20992740035572,
+      "mean_difference": 129.04326,
+      "median_difference": 130.33595,
+      "difference_ci_95": {
+        "lower_95": 122.02613777777778,
+        "upper_95": 135.51961888888889,
+        "method": "Percentile bootstrap",
+        "iterations": 10000
+      },
+      "wilcoxon_statistic": 2.0,
+      "p_value": 1.8650302109207724e-16,
+      "effect_size_rank_biserial": 0.999023199023199,
+      "effect_interpretation": "Large",
+      "p_value_holm_adjusted": 5.231370050127636e-16,
+      "holm_threshold": 0.05,
+      "holm_rank": 3,
+      "significant_after_holm": true
+    },
+    "normal_vs_cached": {
+      "comparison": "normal_vs_cached",
+      "paired_runs": 90,
+      "baseline_mean": 2886.142298888889,
+      "treatment_mean": 24.19670111111111,
+      "speedup_mean": 119.2783382179141,
+      "speedup_median": 151.5640572280908,
+      "reduction_pct": 99.16162480552583,
+      "mean_difference": 2861.945597777778,
+      "median_difference": 2829.7797499999997,
+      "difference_ci_95": {
+        "lower_95": 2837.8252677777778,
+        "upper_95": 2888.516478888889,
+        "method": "Percentile bootstrap",
+        "iterations": 10000
+      },
+      "wilcoxon_statistic": 0.0,
+      "p_value": 1.7437900167092118e-16,
+      "effect_size_rank_biserial": 1.0,
+      "effect_interpretation": "Large",
+      "p_value_holm_adjusted": 5.231370050127636e-16,
+      "holm_threshold": 0.025,
+      "holm_rank": 2,
+      "significant_after_holm": true
+    }
+  }
+}
